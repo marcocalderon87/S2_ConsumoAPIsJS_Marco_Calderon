@@ -66,10 +66,10 @@ Separar la validación de los datos del consumo de la API.
 Evitar el cálculo innecesario de los contadores al filtrar las tareas.
 Incorporar pruebas automatizadas para comprobar el funcionamiento de las funciones.
 
-**Comparación de versiones
+**Comparación de versiones en Main: https://github.com/marcocalderon87/S2_ConsumoAPIsJS_Marco_Calderon
 Versión original: s2-antes.
 Rama de mejoras: mejoras-informe.
-Enlace de comparación: https://github.com/marcocalderon87/S2_ConsumoAPIsJS_Marco_Calderon
+Enlace de comparación: https://github.com/marcocalderon87/S2_ConsumoAPIsJS_Marco_Calderon/tree/mejoras-informe
 
 **Pruebas automatizadas
 Se utiliza la herramienta node:test de Node.js para comprobar la transformación, el filtrado y el resumen de datos, así como el manejo de errores de la API.
