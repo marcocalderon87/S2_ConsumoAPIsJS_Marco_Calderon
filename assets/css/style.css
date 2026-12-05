@@ -144,3 +144,18 @@ footer {
         flex-direction: column;
     }
 }
+
+/* Mejoras de accesibilidad */
+
+caption {
+    padding: 12px;
+    font-weight: bold;
+    text-align: left;
+    background-color: white;
+}
+
+button:focus-visible,
+select:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
