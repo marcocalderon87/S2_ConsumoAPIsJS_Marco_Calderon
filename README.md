@@ -54,3 +54,37 @@ https://jsonplaceholder.typicode.com/guide/
 
 ** Autor
 Marco Calderon Fonseca
+
+* Informe técnico de optimización, pruebas y refactorización
+
+**Mejoras de la aplicación
+Para esta segunda actividad se utiliza TaskFlow S2 como aplicación base.
+
+**Las mejoras propuestas son:
+Mejorar la accesibilidad de la tabla y la navegación por teclado.
+Separar la validación de los datos del consumo de la API.
+Evitar el cálculo innecesario de los contadores al filtrar las tareas.
+Incorporar pruebas automatizadas para comprobar el funcionamiento de las funciones.
+
+**Comparación de versiones
+Versión original: s2-antes.
+Rama de mejoras: mejoras-informe.
+Enlace de comparación: https://github.com/marcocalderon87/S2_ConsumoAPIsJS_Marco_Calderon
+
+**Pruebas automatizadas
+Se utiliza la herramienta node:test de Node.js para comprobar la transformación, el filtrado y el resumen de datos, así como el manejo de errores de la API.
+Para ejecutar las pruebas, abrir la terminal en la carpeta principal del proyecto y utilizar el comando:
+npm test
+
+**Resultados obtenidos:
+Total de pruebas: 9
+Pruebas aprobadas: 9
+Pruebas fallidas: 0
+Las evidencias se encuentran en la carpeta evidencias/informe.
+
+**Despliegue de la aplicación
+Plataforma: Netlify.
+Enlace público: https://splendorous-panda-1fbc18.netlify.app/
+
+Verificación del funcionamiento:
+Realicé las pruebas de la aplicación publicada en Netlify y comprobé que las tareas se cargan correctamente desde la API, los filtros funcionan según la opción seleccionada y los contadores muestran las cantidades correspondientes. También verifiqué el acceso desde una ventana de incógnito. Todo funcionó correctamente y según lo esperado, sin presentar errores.
