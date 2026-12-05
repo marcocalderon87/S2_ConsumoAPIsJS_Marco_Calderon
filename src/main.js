@@ -19,8 +19,8 @@ let tareas = [];
 const boton = document.getElementById("btnCargar");
 const filtro = document.getElementById("filtro");
 
-// Actualizar la información de la pantalla.
-function actualizarPantalla() {
+// Actualizar solamente la tabla.
+function actualizarTabla() {
 
     const tareasFiltradas = filtrarTareas(
         tareas,
@@ -28,6 +28,12 @@ function actualizarPantalla() {
     );
 
     mostrarTareas(tareasFiltradas);
+}
+
+// Actualizar la tabla y los contadores.
+function actualizarPantalla() {
+
+    actualizarTabla();
 
     const resumen = calcularResumen(tareas);
 
@@ -75,4 +81,4 @@ async function cargarTareas() {
 // Eventos de la aplicación.
 boton.addEventListener("click", cargarTareas);
 
-filtro.addEventListener("change", actualizarPantalla);
+filtro.addEventListener("change", actualizarTabla);
